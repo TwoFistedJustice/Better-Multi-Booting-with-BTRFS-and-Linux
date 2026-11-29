@@ -33,7 +33,7 @@ down the list. Keep doing that till you either get to your desktop or run out of
 Once you are in your system all good and proper open a terminal and run some utilities to rebuild your
 broken kernel.
 
-`sudo dpgk --configure -a`
+`sudo dpkg --configure -a`
 
 If that doesn't work, well then I can't help you. Go ahead and panic if it helps you.
 
@@ -49,6 +49,7 @@ In my case, attempting to install updates failed because package-kit had an unme
 I fixed that with (no additional parameters needed): 
 `sudo apt --fix-broken install`
 
+`sudo apt-get update` - synchronizes package index
 Then ran `sudo apt-get upgrade` which upgrades all the various little packages.  
 
 ran `sudo apt-get autoremove` - it removed all the left over junk and ALL old linux kernels, so no way to recover... [how to prevent that?]
@@ -60,7 +61,7 @@ Installing 6.8.5-58 generic
 Don't use the automatic tool. It may overwrite your configurations. (I actually don't know if it will, I didn't trust it.)
 Use the command line:
 
-`sudo do-release-upgrade | tee ~/Documents/upgrade.log`
+`sudo do-release-upgrade | tee -a ~/Documents/upgrade.log`
 
 The first half starts the attended upgrade process (meaning you must attend to it and occasionally make a decision)
 The second half outputs the upgrade logs to your desktop, so you can read them later (useful for troubleshooting).
