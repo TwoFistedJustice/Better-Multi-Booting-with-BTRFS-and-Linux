@@ -160,6 +160,8 @@ Note: You will be repeating these steps, excepting D and E with your secondary d
 - Part D as part of [Phase 5](#phase-5---configure-secondary-os) **( NO )**
 - Part E as part of [Phase 5](#phase-5---configure-secondary-os) **( NO )**
 
+**Steps A through G**
+
 A - [Decide What to call your subvolumes](#step-a-decide-what-you-will-call-your-subvolumes) \
 B - [Modify fstab](#step-b-modify-fstab) \
 C - [Modify grub.cfg](#step-c---modify-grubcfg) \
@@ -188,8 +190,8 @@ Save the file and exit.
 
   **Location:** `@ku/boot/grub/grub.cfg`
 
-Find it with the file explorer Dolphin. Make a backup copy. Right click on the original and select "Open with Kate".
-It's a long file. Take a few minutes to get familiar with the various sections. It's okay if you don't understand it. Just note where the sections for starters.
+Find it with the file explorer Dolphin. Make a backup copy. Right-click on the original and select "Open with Kate".
+It's a long file. Take a few minutes to get familiar with the various sections. It's okay if you don't understand it. Just note where the sections are for starters.
 
 The part you will need to be most familiar with is the section "10_linux". This is where all the auto-generated grub menu options are kept.
 We are going to use Kate's Find & Replace feature. Weird thing: Kate has TWO similar looking F&R features.
@@ -232,7 +234,7 @@ Save and exit.
 
 (not for Phase 5)
 
-In the next step we will use **Krusader** file explorer. It is not installed by default. So open the package manager **Muon**, click "Check for Updates", then
+In the next step we will use **Krusader** file explorer. It is not installed by default. So open the package manager ~~Muon~~ Synaptic, click "Check for Updates", then
 install Krusader.
 
 #### Step 3E - Modify grub.cfg ( told you )
